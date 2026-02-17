@@ -1,0 +1,1 @@
+# numerologiy_calculator
